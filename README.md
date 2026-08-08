@@ -1,4 +1,4 @@
- Buckling Strength Prediction of Corrugated Steel Plates
+Compression Buckling Strength of Trapezoidal Corrugated Steel Plates
 ===================================================================
 
 1. Install Python and the required dependencies.
