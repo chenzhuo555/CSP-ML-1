@@ -1,16 +1,4 @@
 Compression Buckling Strength of Trapezoidal Corrugated Steel Plates
 ===================================================================
 
-1. Install Python and the required dependencies.
-
-2. Place GuI.py, the XGBoost model file, and the interface images in the same folder.
-
-3. Open a command window in this folder and run GUI.py.
-
-4. Enter the required values on the left side of the interface.
-
-5. Click Predict to view the formula-based prediction, XGBoost prediction, relative difference, and SHAP interpretation.
-
-6. Click Reset to restore the default settings.
-
-7. Click Export to save the current prediction results.
+This project was developed to provide a fast and accessible method for evaluating the axial buckling performance of trapezoidal corrugated steel plates. Conventional finite element analysis can be time consuming, while existing design formulas may have limited accuracy across different geometric configurations. To address these limitations, the program combines a modified buckling coefficient formula with an XGBoost prediction model to estimate the buckling coefficient and critical buckling strength. SHAP analysis is also incorporated to explain how each input parameter influences an individual prediction. Through a PySide6 based graphical interface, users can enter geometric parameters and obtain prediction results directly, making the tool useful for preliminary design, parameter analysis, and rapid assessment of corrugated steel plates.
